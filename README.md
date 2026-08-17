@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Rule-Based Chatbot
 
 ## Task 1: Chatbot with Rule-Based Responses
@@ -118,3 +119,6 @@ Ctrl + C
 ```
 
 in the VS Code terminal.
+=======
+# Rule_Based_Chatbot_Project
+>>>>>>> 31feb86ec1f03c20572202e9a71d0be71f87aacf
